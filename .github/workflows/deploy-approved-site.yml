@@ -1,0 +1,54 @@
+name: Deploy approved CHAPTER64 public site
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && vars.C64_PUBLIC_RELEASE_APPROVED == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            site
+            site.sha256
+          sparse-checkout-cone-mode: false
+      - uses: actions/configure-pages@v5
+      - name: Verify the reviewed public artifact
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f site/index.html && test -f site/.nojekyll
+          test -f site.sha256 && test ! -L site.sha256
+          if find site -type l -print -quit | grep -q .; then exit 1; fi
+          if find site -type f ! -name '.nojekyll' ! -name '*.html' ! -name '*.txt' ! -name '*.js' ! -name '*.css' ! -name '*.woff2' -print -quit | grep -q .; then exit 1; fi
+          cd site
+          sha256sum --strict -c ../site.sha256
+          test "$(find . -type f | wc -l)" = "$(wc -l < ../site.sha256)"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

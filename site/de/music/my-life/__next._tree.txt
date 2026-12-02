@@ -1,0 +1,6 @@
+:HL["/_next/static/css/3c69b40280545f3f.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"route","t":"oc","k":"music/my-life","s":[]},"h":65632,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"language","t":"d","k":"de","s":["_not-found","_global-error"]},"h":196720,"c":"$Q3"}]]
+1:[["children",{"s":"(localized)","h":131184,"c":"$Q2"}]]
+0:{"b":"RlZ-5AuC4ATXlHhJquo5f","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
