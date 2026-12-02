@@ -1,5 +1,5 @@
-:HL["/_next/static/css/a0c8031766d04b99.css","style"]
+:HL["/_next/static/css/50f61f59019ce086.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"route","t":"c","k":"the-artist","s":["_not-found","_global-error"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"(english)","h":131184,"c":"$Q2"}]]
-0:{"b":"M3wlWYij0erDTIGnW0Npc","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"sgoKISfAJFsXvaMSFlrb1","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
