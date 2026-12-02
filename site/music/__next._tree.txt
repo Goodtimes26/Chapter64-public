@@ -1,5 +1,5 @@
-:HL["/_next/static/css/50f61f59019ce086.css","style"]
+:HL["/_next/static/css/364c22ac1f48ea0f.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"route","t":"c","k":"music","s":["_not-found","_global-error"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"(english)","h":131184,"c":"$Q2"}]]
-0:{"b":"sgoKISfAJFsXvaMSFlrb1","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"sfK1RhGg7ITKCigxQNDGP","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
