@@ -32,7 +32,7 @@ jobs:
           test -f site/index.html && test -f site/.nojekyll
           test -f site.sha256 && test ! -L site.sha256
           if find site -type l -print -quit | grep -q .; then exit 1; fi
-          if find site -type f ! -name '.nojekyll' ! -name '*.html' ! -name '*.txt' ! -name '*.js' ! -name '*.css' ! -name '*.woff2' -print -quit | grep -q .; then exit 1; fi
+          if find site -type f ! -name '.nojekyll' ! -name '*.html' ! -name '*.txt' ! -name '*.js' ! -name '*.css' ! -name '*.woff2' ! -path 'site/listening/*.mp3' ! -path 'site/release-artwork/*.jpg' -print -quit | grep -q .; then exit 1; fi
           cd site
           sha256sum --strict -c ../site.sha256
           test "$(find . -type f | wc -l)" = "$(wc -l < ../site.sha256)"
