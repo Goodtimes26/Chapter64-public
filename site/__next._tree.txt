@@ -1,5 +1,5 @@
-:HL["/_next/static/css/7229dc2e4e3f82fb.css","style"]
+:HL["/_next/static/css/2c40676f9cbe01e9.css","style"]
 :HL["/release-artwork/artist.jpg","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"(english)","h":112,"c":"$Q2"}]]
-0:{"b":"E_kVlcZ7IMkX-8SeruKhg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"rz2MFPCaGNMkHE0XWo0V-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
