@@ -1,6 +1,6 @@
-:HL["/_next/static/css/1dc14b8709bff516.css","style"]
+:HL["/_next/static/css/9a41c8bea30b5d2b.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"route","t":"oc","k":"singles","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"language","t":"d","k":"nl","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":196720,"c":"$Q3"}]]
 1:[["children",{"s":"(localized)","h":131184,"c":"$Q2"}]]
-0:{"b":"_L2RNcT3GzJc97coxh4aq","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"VAzy5Jvuz84b4JF0Jfvt2","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
