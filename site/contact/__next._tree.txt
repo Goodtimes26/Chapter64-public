@@ -1,6 +1,5 @@
-:HL["/_next/static/css/82453561ced5e6dc.css","style"]
-:HL["/_next/static/css/33763ec7b8c303fe.css","style"]
+:HL["/_next/static/css/74133acad33147ee.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"route","t":"c","k":"contact","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":65632,"c":"$Q3"}]]
-1:[["children",{"s":"(english)","h":131184,"c":"$Q2"}]]
-0:{"b":"def6qxyahAbubxRpLOuFx","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+1:[["children",{"s":"(english)","h":131168,"c":"$Q2"}]]
+0:{"b":"jyyls68cbqYM1CcrDwzdP","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
