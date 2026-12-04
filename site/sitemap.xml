@@ -43,6 +43,27 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/music/" />
 </url>
 <url>
+<loc>https://www.chapter64music.com/virtual-studio/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.chapter64music.com/virtual-studio/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://www.chapter64music.com/nl/virtual-studio/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://www.chapter64music.com/de/virtual-studio/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/virtual-studio/" />
+</url>
+<url>
+<loc>https://www.chapter64music.com/nl/virtual-studio/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.chapter64music.com/virtual-studio/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://www.chapter64music.com/nl/virtual-studio/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://www.chapter64music.com/de/virtual-studio/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/virtual-studio/" />
+</url>
+<url>
+<loc>https://www.chapter64music.com/de/virtual-studio/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.chapter64music.com/virtual-studio/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://www.chapter64music.com/nl/virtual-studio/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://www.chapter64music.com/de/virtual-studio/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/virtual-studio/" />
+</url>
+<url>
 <loc>https://www.chapter64music.com/singles/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://www.chapter64music.com/singles/" />
 <xhtml:link rel="alternate" hreflang="nl" href="https://www.chapter64music.com/nl/singles/" />
