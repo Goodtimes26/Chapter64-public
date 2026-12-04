@@ -1,5 +1,5 @@
-:HL["/_next/static/css/01cd94681a2fa3ec.css","style"]
+:HL["/_next/static/css/f543a27d80aa81ff.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"route","t":"c","k":"singles/a-beautiful-lie","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"(english)","h":131168,"c":"$Q2"}]]
-0:{"b":"448_WgfQRbVdEV3h34w0p","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"hxRwm0Lonn4-QcaWC2XY0","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
