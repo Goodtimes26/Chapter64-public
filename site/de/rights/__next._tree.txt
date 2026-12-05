@@ -1,7 +1,7 @@
 :HL["/_next/static/css/4a84e202ef2118f9.css","style"]
-:HL["/_next/static/css/81e750a76fbfd302.css","style"]
+:HL["/_next/static/css/a7a2e63725c348ea.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"route","t":"oc","k":"rights","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"language","t":"d","k":"de","s":["_not-found","_global-error","gastenboek-beheer","robots.txt","sitemap.xml"]},"h":196704,"c":"$Q3"}]]
 1:[["children",{"s":"(localized)","h":131168,"c":"$Q2"}]]
-0:{"b":"jRejfi_DVX1MtKLCU4UD2","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"QhK_7pXo1c31n0Di0tRyq","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
