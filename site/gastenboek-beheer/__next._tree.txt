@@ -2,4 +2,4 @@
 :HL["/_next/static/css/bc561c688b1319fb.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"gastenboek-beheer","h":96,"c":"$Q2"}]]
-0:{"b":"VVEsy1NFRDHwbsS2qSohX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Q0zkU4RzaiMGPzpBL69UA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
