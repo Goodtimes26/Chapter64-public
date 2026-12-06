@@ -1,5 +1,5 @@
-:HL["/_next/static/css/31f6d7b7fae4aad3.css","style"]
+:HL["/_next/static/css/8d3ba3f033eefede.css","style"]
 :HL["/_next/static/css/5b19cee0828a5df8.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"gastenboek-beheer","h":96,"c":"$Q2"}]]
-0:{"b":"SMYd7-P0nhRyXlw-ZsQfd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"4goFmUn42FuQ178iZwCMY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
