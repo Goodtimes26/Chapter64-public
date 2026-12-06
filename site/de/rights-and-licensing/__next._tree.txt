@@ -1,7 +1,7 @@
-:HL["/_next/static/css/030a09dacd6057bc.css","style"]
+:HL["/_next/static/css/78a1e2356bb780bc.css","style"]
 :HL["/_next/static/css/a7a2e63725c348ea.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"route","t":"oc","k":"rights-and-licensing","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"language","t":"d","k":"de","s":["_not-found","_global-error","gastenboek-beheer","robots.txt","sitemap.xml"]},"h":196704,"c":"$Q3"}]]
 1:[["children",{"s":"(localized)","h":131136,"c":"$Q2"}]]
-0:{"b":"yW9ZuIoFX_goNzQKprOiH","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"369bZIDC51MmSEJLhT8tJ","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
