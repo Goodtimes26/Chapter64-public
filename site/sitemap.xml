@@ -43,6 +43,27 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/music/" />
 </url>
 <url>
+<loc>https://www.chapter64music.com/music/albums/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.chapter64music.com/music/albums/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://www.chapter64music.com/nl/music/albums/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://www.chapter64music.com/de/music/albums/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/music/albums/" />
+</url>
+<url>
+<loc>https://www.chapter64music.com/nl/music/albums/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.chapter64music.com/music/albums/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://www.chapter64music.com/nl/music/albums/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://www.chapter64music.com/de/music/albums/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/music/albums/" />
+</url>
+<url>
+<loc>https://www.chapter64music.com/de/music/albums/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.chapter64music.com/music/albums/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://www.chapter64music.com/nl/music/albums/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://www.chapter64music.com/de/music/albums/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/music/albums/" />
+</url>
+<url>
 <loc>https://www.chapter64music.com/virtual-studio/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://www.chapter64music.com/virtual-studio/" />
 <xhtml:link rel="alternate" hreflang="nl" href="https://www.chapter64music.com/nl/virtual-studio/" />
@@ -104,6 +125,27 @@
 <xhtml:link rel="alternate" hreflang="nl" href="https://www.chapter64music.com/nl/second-love/" />
 <xhtml:link rel="alternate" hreflang="de" href="https://www.chapter64music.com/de/second-love/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/second-love/" />
+</url>
+<url>
+<loc>https://www.chapter64music.com/singles/perfect-timing/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.chapter64music.com/singles/perfect-timing/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://www.chapter64music.com/nl/singles/perfect-timing/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://www.chapter64music.com/de/singles/perfect-timing/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/singles/perfect-timing/" />
+</url>
+<url>
+<loc>https://www.chapter64music.com/nl/singles/perfect-timing/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.chapter64music.com/singles/perfect-timing/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://www.chapter64music.com/nl/singles/perfect-timing/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://www.chapter64music.com/de/singles/perfect-timing/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/singles/perfect-timing/" />
+</url>
+<url>
+<loc>https://www.chapter64music.com/de/singles/perfect-timing/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.chapter64music.com/singles/perfect-timing/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://www.chapter64music.com/nl/singles/perfect-timing/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://www.chapter64music.com/de/singles/perfect-timing/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/singles/perfect-timing/" />
 </url>
 <url>
 <loc>https://www.chapter64music.com/singles/second-love/</loc>
