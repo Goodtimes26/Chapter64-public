@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002F[...route]","\u002F[language]\u002F[[...route]]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
