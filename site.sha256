@@ -23,8 +23,8 @@
 085d135e657cfb171976c8408d1067b7312ed1d32d8fd6f9cb2289cc65dc2b55  music/esther-pure/index.html
 08e4fd3a5def14461868bb7f616a2b19221839419a36d42e41e95caaa25173f2  listening/esther-pure-04.mp3
 08fe586eac8674db41520c4b2e962f3c37eac64fae3575667950cc8ba5f36f13  singles/what-if/__next._tree.txt
-09370d7d7f1c2a490d06b51142e4f5745f7bb81f2243be7c0d2912f5c7c54fa3  nl/privacy/__next._full.txt
-09370d7d7f1c2a490d06b51142e4f5745f7bb81f2243be7c0d2912f5c7c54fa3  nl/privacy/index.txt
+c8eee4b3e36180d385a1f5024e230066b952fad3fcc3ee5eb322348573ffea7b  nl/privacy/__next._full.txt
+c8eee4b3e36180d385a1f5024e230066b952fad3fcc3ee5eb322348573ffea7b  nl/privacy/index.txt
 0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683  _next/static/chunks/polyfills-42372ed130431b0a.js
 09ab17c05fd5a774b369e31adf8ce1719b753db288843ce2daa6d95e0bf35dd5  nl/music/unexpected/index.html
 0a126b2170cd2b5d892dfaa1d5847d16b5f27588a09b28867d4b23ced25d4802  release-artwork/the-beautiful-ordinary.jpg
@@ -143,8 +143,8 @@
 3349f4af799d7e43fb717fa82923f1de3224da2d9de47c6fba628cb009823002  listening/the-beautiful-ordinary.mp3
 338d51aedd635448b2987525d5ec0baf7058622957feedee0e15be95cd2aefd4  listening/esther-pure-02.mp3
 348d60fce70e50d21996c02fa8ce97cb47bfbde5d0bdc7dd4a104b8dc66ea236  de/music/big-band-session/__next._tree.txt
-353562a5816f2277ea75b9f3b55dbcdf95cc8ea53e9aa37d20f85bda7d997f8e  nl/privacy/__next.!KGxvY2FsaXplZCk.$d$language.$oc$route.__PAGE__.txt
-353562a5816f2277ea75b9f3b55dbcdf95cc8ea53e9aa37d20f85bda7d997f8e  nl/privacy/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
+04e26bbac041f67ad2af645fda35ef760733b81a6eea2593f81aa7d6ac7703cb  nl/privacy/__next.!KGxvY2FsaXplZCk.$d$language.$oc$route.__PAGE__.txt
+04e26bbac041f67ad2af645fda35ef760733b81a6eea2593f81aa7d6ac7703cb  nl/privacy/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
 369e63383c62c0038a19128a618b432f34d94bdbcd93a4767be2f96ed68ddb6b  de/press-and-media/__next.!KGxvY2FsaXplZCk.$d$language.$oc$route.__PAGE__.txt
 369e63383c62c0038a19128a618b432f34d94bdbcd93a4767be2f96ed68ddb6b  de/press-and-media/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
 37f33d433b50b2579c383cb9313d38ea16662ec33d8334c6cbe869fba24bd0f6  de/__next._full.txt
@@ -164,8 +164,8 @@
 3a2b2144f259a2e0e8555c9bb8f4502b05b91e963714b37a588a2d3dd0981e37  de/rights/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
 3ad9573da553b16c06bea003b4669b7fb3b74c3d042b66b7c82f6eb9bc5a8d07  de/music/unexpected/__next.!KGxvY2FsaXplZCk.$d$language.$oc$route.__PAGE__.txt
 3ad9573da553b16c06bea003b4669b7fb3b74c3d042b66b7c82f6eb9bc5a8d07  de/music/unexpected/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
-3ae585ad2638bde2994691e9fb9f3291049c2675ba6d4bf67837d1d53855cf0b  privacy/__next.!KGVuZ2xpc2gp.$c$route.__PAGE__.txt
-3ae585ad2638bde2994691e9fb9f3291049c2675ba6d4bf67837d1d53855cf0b  privacy/__next.!KGVuZ2xpc2gp/$c$route/__PAGE__.txt
+cbeacfae98d8a9e22ce870adf0325469e0e62c72cbf1ddf846192e7c584bb5f2  privacy/__next.!KGVuZ2xpc2gp.$c$route.__PAGE__.txt
+cbeacfae98d8a9e22ce870adf0325469e0e62c72cbf1ddf846192e7c584bb5f2  privacy/__next.!KGVuZ2xpc2gp/$c$route/__PAGE__.txt
 3b3093dc355106101036a67cbb0ec7e1bfd8cc4fcfe8328135ed1060a6a55816  _next/static/chunks/framework-1796f2d587e2d99d.js
 3beab8997674f011940c6180f36f9827a33f91f58ce40f7c1e71109878e9609d  nl/about/__next._tree.txt
 3d169a5ea98f43b051c5dabf623cd68491fce07570f63a3b99e1d45e2b781f89  nl/music/esther-pure/__next._tree.txt
@@ -261,7 +261,7 @@
 5e1f8697ade10b1b0c1992b23f7532076538ae8db69c2ba9c3dec7aa7d546a83  fonts/kalam-light-latin-ext.woff2
 5ec50c15226fe7df55cad3deb868d6e9c6a039c35583c04963f3a2bc81d6ce80  singles/second-hand-advice/__next.!KGVuZ2xpc2gp.$c$route.__PAGE__.txt
 5ec50c15226fe7df55cad3deb868d6e9c6a039c35583c04963f3a2bc81d6ce80  singles/second-hand-advice/__next.!KGVuZ2xpc2gp/$c$route/__PAGE__.txt
-5f39d3a8164e61f0fe2df8b6a870c9cb57ea0881e0a61930eba03f46e40ef050  nl/privacy/index.html
+9539e16a8d35b854efb8a958f7f19f0e5eeecd5b9872b09d88354d6c54cc21a1  nl/privacy/index.html
 5f620621b3972d40ae214929518117636017bcbbc01f2adf2dd116921fc342f0  nl/music/big-band-session/index.html
 61afc1536db163ba88fa7f0d5275775ffb247e05d76258547d474ea7160d94c6  singles/second-hand-advice/__next._tree.txt
 61b183be3bc025c754887812e169920376989ff013916f321ff35861a0c7e3e8  listening/guilty-13.mp3
@@ -548,7 +548,7 @@ b343fb3bbfdaac69355ded0a76dc8f852b6a23b4c9cc510c5a2f3aea8f8d9568  nl/music/esthe
 b37f5b12fe3eae2c2e324344b6d7ac583d56853e11cfe4f5e2ef43415376e728  live-performances/__next._full.txt
 b37f5b12fe3eae2c2e324344b6d7ac583d56853e11cfe4f5e2ef43415376e728  live-performances/index.txt
 b43addb320e7f7bc16bd6df08a230989e01e8facdf4458853bbb01620b681783  listening/esther-pure-07.mp3
-b490ea6e851ddc79bb581600bbce758667326d668856204f315bf90945726807  de/privacy/index.html
+859cc76679fcf3986257d22a6f69d46256f9c6a6a30c3aa1cbbe162abe531b96  de/privacy/index.html
 b4f12ad73d2cccf6c175f377874044b17d4b53b47cae3323614d562cc4666311  de/rights-and-licensing/__next._tree.txt
 b50213e27d27351ee56f737106185cee1924f022c37e878d8d425f60430c68c0  music/after-dark/__next.!KGVuZ2xpc2gp.$c$route.__PAGE__.txt
 b50213e27d27351ee56f737106185cee1924f022c37e878d8d425f60430c68c0  music/after-dark/__next.!KGVuZ2xpc2gp/$c$route/__PAGE__.txt
@@ -613,8 +613,8 @@ c8395d312acefa0782e493c7e0da49a09286fc3f0ce31aabc55c7c8f50b93a6f  music/albums/i
 c985cdccce10e5f17da6e8429690263655e6fdade8b0f51071143d030fef586d  nl/music/__next._full.txt
 c985cdccce10e5f17da6e8429690263655e6fdade8b0f51071143d030fef586d  nl/music/index.txt
 ca1552abbcd070f5bf22a9873e523a78bbc51377bae12f89911fd5d4472f5c6a  nl/singles/second-love/index.html
-ca363de380766080684981ef62198769d44e26b1e611190a3b4e4145b9922e36  de/privacy/__next.!KGxvY2FsaXplZCk.$d$language.$oc$route.__PAGE__.txt
-ca363de380766080684981ef62198769d44e26b1e611190a3b4e4145b9922e36  de/privacy/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
+c88aa447cc5022f5b175ae3d40779a62de3f3f1797892ed30bb30b11fc36f822  de/privacy/__next.!KGxvY2FsaXplZCk.$d$language.$oc$route.__PAGE__.txt
+c88aa447cc5022f5b175ae3d40779a62de3f3f1797892ed30bb30b11fc36f822  de/privacy/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
 cacf683ccb220570c55866293dfb175f6910e4948fc9c27bf4b3395cf2199f7e  music/my-life/index.html
 cb05b5d988099a4fa083571c88c6a163afcc727976a19045eaf2b03e3d3963f6  nl/music/unexpected/__next.!KGxvY2FsaXplZCk.$d$language.$oc$route.__PAGE__.txt
 cb05b5d988099a4fa083571c88c6a163afcc727976a19045eaf2b03e3d3963f6  nl/music/unexpected/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
@@ -630,7 +630,7 @@ ccddbca27930c04769505fcc11ee0a644b0275034964a07c6d61da43015ca541  nl/singles/__n
 ccddbca27930c04769505fcc11ee0a644b0275034964a07c6d61da43015ca541  nl/singles/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
 cdc7b8dfe2d5438699d3651112b52945930c964d599948350287612cb39ffc40  listening/what-if.mp3
 ce27ee7cb749748db81959734dab18c4ab31a2908a4866fb9951d20be66a7f8d  singles/a-beautiful-lie/__next._tree.txt
-ce45776dfd6dea37dc4b3ee0e5429105dad729b1be66ced92957800c97b242ad  privacy/index.html
+8e98ee14c307d612127b5b4966bf1d40d641a1fa30aac6d384d1a3cadf6f774f  privacy/index.html
 ce491f9abdefb116b95e999e0aac9dc60213b3af40b3653708b040ccc1ff3cc4  de/singles/second-hand-advice/__next.!KGxvY2FsaXplZCk.$d$language.$oc$route.__PAGE__.txt
 ce491f9abdefb116b95e999e0aac9dc60213b3af40b3653708b040ccc1ff3cc4  de/singles/second-hand-advice/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
 cefd00a3af3226ddbfff824ec3eb14ff18da42b547d900efc01482b061526e40  contact/__next.!KGVuZ2xpc2gp.$c$route.__PAGE__.txt
@@ -680,8 +680,8 @@ dc901ab134085b69f0e6efdf2bfb8b87fdc6c3a86c991a84068e86ab01936d03  rights/__next.
 dc901ab134085b69f0e6efdf2bfb8b87fdc6c3a86c991a84068e86ab01936d03  rights/index.txt
 dd010774b007862b5966ae4d24c8a8f3424af989eacd7e01190503cea1a56e17  nl/__next.!KGxvY2FsaXplZCk.$d$language.$oc$route.__PAGE__.txt
 dd010774b007862b5966ae4d24c8a8f3424af989eacd7e01190503cea1a56e17  nl/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
-dd492d3109e2899667e4267d35d3a9fd828deaec8f3b596d8ee85e377b44ed83  privacy/__next._full.txt
-dd492d3109e2899667e4267d35d3a9fd828deaec8f3b596d8ee85e377b44ed83  privacy/index.txt
+353942a092c61d4491732e4852186401e9e4740bad3e70ade6e86fbb2da91fb8  privacy/__next._full.txt
+353942a092c61d4491732e4852186401e9e4740bad3e70ade6e86fbb2da91fb8  privacy/index.txt
 de01c0b86cfcb6c1410ec4a044c8162610c23a55e6a70d5cc1af4062d0326467  nl/singles/perfect-timing/index.html
 de355410ed53fa7a8f758a38f42f79df067f44751715fff63543751e990c42a5  de/music/christmas-memories/__next._full.txt
 de355410ed53fa7a8f758a38f42f79df067f44751715fff63543751e990c42a5  de/music/christmas-memories/index.txt
@@ -781,8 +781,8 @@ f55ce2135048025d276da6c76361faa758d661758a77b77d8355ecddbf62ca8d  nl/singles/sec
 f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f  fonts/Kalam-OFL.txt
 f6471729f5a5d21df4d3cb8a251b0cc649c0dd7c73faee2bb628a9263be5576b  _next/static/chunks/106.5083b82ff9a53d23.js
 f6b28a14d923a928f93f912a128f34a0728e57904f3951a9c737bbef98d37d35  listening/my-life-15.mp3
-f6b98b8f5bbbe9b6a41e723ae56f11f46ae46f204b13bfa910dca8c56369c8ba  de/privacy/__next._full.txt
-f6b98b8f5bbbe9b6a41e723ae56f11f46ae46f204b13bfa910dca8c56369c8ba  de/privacy/index.txt
+e48642c5bfb566a0f5d7343aaaca16318a2f09a2e8ad9f6531d8fc9b630aaf96  de/privacy/__next._full.txt
+e48642c5bfb566a0f5d7343aaaca16318a2f09a2e8ad9f6531d8fc9b630aaf96  de/privacy/index.txt
 f73b8244fc549dddd6c53b8c3564246d66ecf5619b72d61e95ac64df25fa37ca  singles/second-love/__next._full.txt
 f73b8244fc549dddd6c53b8c3564246d66ecf5619b72d61e95ac64df25fa37ca  singles/second-love/index.txt
 f7e15f0d356f5457a618e3471a9d5cbeecb44a2f7ad5af48a3a9e24cff28bd5e  de/singles/i-just-wanna-walk-home/index.html
