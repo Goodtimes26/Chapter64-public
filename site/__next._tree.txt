@@ -3,4 +3,4 @@
 :HL["/release-artwork/artist.jpg","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"(english)","h":64,"c":"$Q2"}]]
-0:{"b":"KSQC1NgCIhzNfC0-5b9Vr","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"Tn0HsBL7VIMwWE03tZCoE","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
