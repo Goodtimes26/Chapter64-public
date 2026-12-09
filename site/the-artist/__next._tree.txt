@@ -1,6 +1,6 @@
-:HL["/_next/static/css/bf0385282740c033.css","style"]
+:HL["/_next/static/css/296203f0cf64e88e.css","style"]
 :HL["/_next/static/css/956005439cc945b9.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"route","t":"c","k":"the-artist","s":["_not-found","_global-error","gastenboek-beheer","robots.txt","sitemap.xml"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"(english)","h":131136,"c":"$Q2"}]]
-0:{"b":"Ouv1ntjnUGSpy-cOfX9sb","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"aXyAoGvMhTh6EGzKno9SU","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
