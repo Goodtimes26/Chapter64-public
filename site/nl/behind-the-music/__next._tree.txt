@@ -1,7 +1,7 @@
-:HL["/_next/static/css/d5889f8878f35d32.css","style"]
+:HL["/_next/static/css/fbe4649d850e2ab0.css","style"]
 :HL["/_next/static/css/956005439cc945b9.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"route","t":"oc","k":"behind-the-music","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"language","t":"d","k":"nl","s":["_not-found","_global-error","gastenboek-beheer","lyrics-data","robots.txt","sitemap.xml"]},"h":196704,"c":"$Q3"}]]
 1:[["children",{"s":"(localized)","h":131136,"c":"$Q2"}]]
-0:{"b":"E-sssW8LW-KEq_o7fyfo1","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"ikz640iFZKTT8wDzTvNhF","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
