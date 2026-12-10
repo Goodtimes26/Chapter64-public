@@ -1,6 +1,6 @@
-:HL["/_next/static/css/fbe4649d850e2ab0.css","style"]
+:HL["/_next/static/css/3843b1f2784b5156.css","style"]
 :HL["/_next/static/css/956005439cc945b9.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"route","t":"c","k":"music/unexpected","s":["_not-found","_global-error","gastenboek-beheer","lyrics-data","robots.txt","sitemap.xml"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"(english)","h":131136,"c":"$Q2"}]]
-0:{"b":"vaKQc7U1pEuTHpDsnuNrJ","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"0zJo9ljXvRQJzQx4121dn","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
