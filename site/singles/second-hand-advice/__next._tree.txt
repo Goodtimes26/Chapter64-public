@@ -1,6 +1,6 @@
-:HL["/_next/static/css/13d85c7bcf978698.css","style"]
+:HL["/_next/static/css/d5889f8878f35d32.css","style"]
 :HL["/_next/static/css/956005439cc945b9.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"route","t":"c","k":"singles/second-hand-advice","s":["_not-found","_global-error","gastenboek-beheer","lyrics-data","robots.txt","sitemap.xml"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"(english)","h":131136,"c":"$Q2"}]]
-0:{"b":"zxn5Xeu_5ifLm9kegA7NN","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"E-sssW8LW-KEq_o7fyfo1","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
