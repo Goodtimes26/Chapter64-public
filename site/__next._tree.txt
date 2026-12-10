@@ -4,4 +4,4 @@
 :HL["/release-artwork/artist-compact-900.jpg","image",{"fetchPriority":"high","media":"(max-width: 600px)"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"(english)","h":64,"c":"$Q2"}]]
-0:{"b":"ikz640iFZKTT8wDzTvNhF","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"fT9HeDgLcxhlbs28Ws9O5","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
