@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Backstage YouTube Analytics Privacy | CHAPTER64MUSIC</title>
+  <style>
+    :root{color-scheme:dark;background:#100e0b;color:#f5eee2;font:1rem/1.6 system-ui,sans-serif}
+    main{max-width:44rem;margin:3rem auto;padding:0 1.25rem}
+    h1,h2,a{color:#f3cd81}h1{line-height:1.2}h2{font-size:1.25rem}
+    a:focus-visible{outline:2px solid #f3cd81;outline-offset:3px}
+  </style>
+</head>
+<body>
+<main>
+  <p><a href="/backstage/">CHAPTER64MUSIC Backstage</a></p>
+  <h1>YouTube Analytics integration privacy</h1>
+  <p>CHAPTER64MUSIC operates this read-only integration for its authorised Backstage administrators. It uses YouTube API Services to retrieve daily aggregate video-view counts for the CHAPTER64MUSIC YouTube channel and display them in the private Backstage dashboard.</p>
+  <h2>Data and access</h2>
+  <p>Google handles sign-in and consent. The integration requests the YouTube Analytics read-only scope and only queries reporting dates and aggregate channel video-view counts. It does not retrieve individual viewer identities, private messages, advertising or revenue data, or modify YouTube content or settings.</p>
+  <p>Backstage stores reporting dates, aggregate counts and import timestamps in its private Supabase database. OAuth credentials and tokens are kept server-side. Backstage administrators use two-step verification. Supabase provides hosting and storage for the integration. Google Analytics reporting data from this connection is not sold, used for advertising or published publicly.</p>
+  <h2>Retention and control</h2>
+  <p>The automatic job rechecks authorisation when it runs. Aggregate historical counts are kept for internal comparison while authorised. You can revoke the integration in <a href="https://security.google.com/settings/security/permissions">Google Account permissions</a>. To request deletion of data stored by this integration, email <a href="mailto:info@chapter64music.com">info@chapter64music.com</a>. Deleting these Backstage records does not delete content or analytics at YouTube.</p>
+  <p>Google handles its own services under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+  <h2 lang="nl">Kort in het Nederlands</h2>
+  <p lang="nl">Deze koppeling leest alleen dagelijkse, geaggregeerde videoweergaven van ons YouTube-kanaal en bewaart die in beveiligd Backstage. Trek toestemming in via <a href="https://security.google.com/settings/security/permissions">Google-accountrechten</a> of vraag verwijdering aan via <a href="mailto:info@chapter64music.com">info@chapter64music.com</a>.</p>
+  <h2 lang="de">Kurz auf Deutsch</h2>
+  <p lang="de">Die Verbindung liest ausschließlich tägliche, zusammengefasste Videoaufrufe unseres YouTube-Kanals und speichert sie im geschützten Backstage. Den Zugriff können Sie unter <a href="https://security.google.com/settings/security/permissions">Google-Kontoberechtigungen</a> widerrufen oder die Löschung über <a href="mailto:info@chapter64music.com">info@chapter64music.com</a> beantragen.</p>
+</main>
+</body>
+</html>
