@@ -202,6 +202,7 @@
 2db1fcc49c649314777be874cb7c8e61501a660b767d4bf94ec80910565868c3  de/singles/the-beautiful-ordinary/index.html
 2eb8eb8c2d0092ea83b3b5b9afda5d8d6737441814f19983237fc283a3b8478f  de/singles/the-beautiful-ordinary/__next._full.txt
 2eb8eb8c2d0092ea83b3b5b9afda5d8d6737441814f19983237fc283a3b8478f  de/singles/the-beautiful-ordinary/index.txt
+2ec9bba3e5923065a08c1dcd7d897b6b032b7c76a57a75dfb0e211d4e0b83b57  backstage/index.html
 2eddd712fb90b13d3f46f21be97cc266fb26244a2fb44904ab3aeae66d06e196  nl/music/albums/__next.!KGxvY2FsaXplZCk.$d$language.$oc$route.__PAGE__.txt
 2eddd712fb90b13d3f46f21be97cc266fb26244a2fb44904ab3aeae66d06e196  nl/music/albums/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
 2f1e680596ff6251e3587ddf7b5a5a23f83e0f4cbf631bd40c2e41036d940162  listening/my-life-08.mp3
@@ -568,7 +569,6 @@
 8dd8aab8837e653ed32c1a86ec028b0ef6dbc58c6e37870bf0556e33b74f3295  nl/privacy/index.html
 8df2ff5bc38c0e90bde92156178aef2085d1f27fccecf330a10dd8fd9027320c  singles/second-love/__next.!KGVuZ2xpc2gp.$c$route.__PAGE__.txt
 8df2ff5bc38c0e90bde92156178aef2085d1f27fccecf330a10dd8fd9027320c  singles/second-love/__next.!KGVuZ2xpc2gp/$c$route/__PAGE__.txt
-8e125c810f2b872217ecb4223317bef085394eca7f15da0f69688775f8c61d9b  backstage/index.html
 8e1a65029a897ae5a8e78862684bbb9c7e3875a4e019f3b9c34a863ed1f85e1c  nl/second-love/index.html
 8e2edaa6a7a406b7355fec89caddf398b9f31d0afb0fc33e0a6e0c1980095044  privacy/index.html
 8e4c91549dcdf2ea5a8ebfcf1b4e0903ff0f6a884ff066f3381ecfa1e4fbc408  nl/singles/second-hand-advice/__next.!KGxvY2FsaXplZCk.$d$language.$oc$route.__PAGE__.txt
@@ -602,6 +602,7 @@
 960e17e9634279ed46c42e7ce9e5fbdf7b567455616e416c802677976d386cc8  nl/singles/second-love/__next._tree.txt
 961049e38260bcb28aef81a6f2160219fc24bc19b7d54567d9efa41cc1707b71  de/singles/suddenly-somebody/__next._full.txt
 961049e38260bcb28aef81a6f2160219fc24bc19b7d54567d9efa41cc1707b71  de/singles/suddenly-somebody/index.txt
+963a447123e54bec0bae34a5ee1f2f565abc4a3af87cb9634f2fc78904674ff2  backstage/assets/online-j_zqArh8.css
 9734861825fcc023b35e2243678a0b45b66b6d4d187ee0383ef83672e4d8f445  about/__next._full.txt
 9734861825fcc023b35e2243678a0b45b66b6d4d187ee0383ef83672e4d8f445  about/index.txt
 97f21db432c7c4048e5b7c80fa2a968849c50e87c250e7e16a4e6736ec13234d  lyrics-data/esther-pure-07-97f21db432c7c4048e5b.txt
@@ -642,6 +643,7 @@
 9fc2d15e3d1458d093cbf4988f561bb38a5f6182648b92d867d4acfa7bc661f0  press-and-media/__next._full.txt
 9fc2d15e3d1458d093cbf4988f561bb38a5f6182648b92d867d4acfa7bc661f0  press-and-media/index.txt
 9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543  fonts/dm-sans.woff2
+a05ad94e4fe3b2eee7057b12ee256982bba362411076a7c5fa228c14b9577b8b  backstage/assets/online-DhBOz620.js
 a1072ed9dd07fb4e40161d29a37079bf4b1285bba8fa7468bcde49ec3444f388  lyrics-data/a-beautiful-lie-a1072ed9dd07fb4e4016.txt
 a16b5388c896d97c4c0b1c94bac392e1ebbee21f8d0abc872fc675a86a9b33a3  de/music/albums/__next._tree.txt
 a1fabe57c628cf15f9db5361403ee9f9a0aebd665901ea7011f4aafe9d60265c  nl/singles/what-if/__next._tree.txt
