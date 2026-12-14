@@ -202,7 +202,6 @@
 2db1fcc49c649314777be874cb7c8e61501a660b767d4bf94ec80910565868c3  de/singles/the-beautiful-ordinary/index.html
 2eb8eb8c2d0092ea83b3b5b9afda5d8d6737441814f19983237fc283a3b8478f  de/singles/the-beautiful-ordinary/__next._full.txt
 2eb8eb8c2d0092ea83b3b5b9afda5d8d6737441814f19983237fc283a3b8478f  de/singles/the-beautiful-ordinary/index.txt
-2ec9bba3e5923065a08c1dcd7d897b6b032b7c76a57a75dfb0e211d4e0b83b57  backstage/index.html
 2eddd712fb90b13d3f46f21be97cc266fb26244a2fb44904ab3aeae66d06e196  nl/music/albums/__next.!KGxvY2FsaXplZCk.$d$language.$oc$route.__PAGE__.txt
 2eddd712fb90b13d3f46f21be97cc266fb26244a2fb44904ab3aeae66d06e196  nl/music/albums/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
 2f1e680596ff6251e3587ddf7b5a5a23f83e0f4cbf631bd40c2e41036d940162  listening/my-life-08.mp3
@@ -329,6 +328,7 @@
 4e64e06b8deba77cbbf9487c6d48373939b8a99f235a67a4f71a6b45ad68b055  _next/static/chunks/966.1775eb621d8d3e09.js
 4ee7cca1de5b61021d6f9f85c87068e3e87a1843867761fb30b6b826fa13fcb3  nl/music/__next.!KGxvY2FsaXplZCk.$d$language.$oc$route.__PAGE__.txt
 4ee7cca1de5b61021d6f9f85c87068e3e87a1843867761fb30b6b826fa13fcb3  nl/music/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
+4f15a1acc3ef09968470aec17bcb32472ae4dbceaadde2423fe2f0bbec53c94b  backstage/assets/online-BTZj4NHT.js
 4f749ce061865ad312b27324e9977dbd4e477d7c6f7821dd033f4e9b478940b5  release-artwork/big-band-session.jpg
 4fb64b13e5cfab04efa0e94d569b0b3fe0977e3d2c8ac363f0760b7a74ddb0e3  listening/after-dark-03.mp3
 501177bdc29534af45d8c005f9257b45846821d60fb9a09faca7830a00b3470c  singles/second-hand-advice/index.html
@@ -556,6 +556,7 @@
 8a56ec77de32f725d7301f9395aebf0ddcf8815c0949c53c967dcf09eb1f497f  nl/singles/the-beautiful-ordinary/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
 8aa59e7f3863c1ac2e1d5c13b14768d9049fc4ad9dc045f2d40617beb4717e7b  listening/still-into-you.mp3
 8ae9a2a5ccff722cf22bf5d4fe2116dc700ef17071b1fd728a4f2bf6332490b0  fonts/guestbook-clef.woff2
+8b13505d3a9637b8365251efe6d35cca9c985089de7d07289811456d677f52b5  backstage/index.html
 8b20fa53e26787c74fa89ae0b0749df9bf895ebcb213e62f0186e766f5682a60  nl/live-performances/index.html
 8b2f6c7325d3f4a0b7dcbc16f20620c2aeee5dc62d4dec83a96879aed739f6b1  music/big-band-session/index.html
 8baa8c7260e0c6c8718b62b9f4cd4c53d6203dd4f2dbe0efbe5d4b6baa191892  _next/static/chunks/146-ca542b460bea0277.js
@@ -1054,6 +1055,7 @@ f594a783bcbd2836de1bcba93970a10bf764d497859895d2d595c0844a4aa643  de/second-love
 f610856dd020546e2b1ebbf6892b0a678bca514fe2c306518edbf610aa427951  _next/static/chunks/app/(english)/[...route]/page-d0d5aeb666e69fdf.js
 f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f  fonts/Kalam-OFL.txt
 f66760727f2cc939b94bb5e3904cf877c2f9cec69d373865fdd9446d12e1ca30  de/privacy/index.html
+f6ae5e8c7ce0a80eef177fae43207ab47342d263ba1e512e9232eec93fbf1918  backstage/oauth-privacy/index.html
 f6b28a14d923a928f93f912a128f34a0728e57904f3951a9c737bbef98d37d35  listening/my-life-15.mp3
 f6e811ac9b88b493c3eea63aabafee97d0158ee93fd20fb24a8603913c5c3d4f  _next/static/chunks/530-6c3086ce1ddf11a0.js
 f7803edb17c88ba0326df800c83aa83132f8d6a7d789f6608e99ec0c411deb31  de/music/guilty/index.html
@@ -1091,4 +1093,3 @@ fdf9bd6da32a61c50af0d073dffa18bec71f86f9e3de28408a55491c93cfbc2f  nl/behind-the-
 fe04211bc68e713fc69706ee52f18978f9fbc87a843f6703e9235da81169cc39  nl/music/guilty/__next.!KGxvY2FsaXplZCk.$d$language.$oc$route.__PAGE__.txt
 fe04211bc68e713fc69706ee52f18978f9fbc87a843f6703e9235da81169cc39  nl/music/guilty/__next.!KGxvY2FsaXplZCk/$d$language/$oc$route/__PAGE__.txt
 ff380886fa3585a020a1ff8db70deeee5ea086ff81378edd6f953988f0abda63  de/rights-and-licensing/__next._tree.txt
-f6ae5e8c7ce0a80eef177fae43207ab47342d263ba1e512e9232eec93fbf1918  backstage/oauth-privacy/index.html
