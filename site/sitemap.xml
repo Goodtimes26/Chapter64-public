@@ -756,4 +756,25 @@
 <xhtml:link rel="alternate" hreflang="de" href="https://www.chapter64music.com/de/music/big-band-session/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/music/big-band-session/" />
 </url>
+<url>
+<loc>https://www.chapter64music.com/music/written-in-the-heart/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.chapter64music.com/music/written-in-the-heart/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://www.chapter64music.com/nl/music/written-in-the-heart/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://www.chapter64music.com/de/music/written-in-the-heart/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/music/written-in-the-heart/" />
+</url>
+<url>
+<loc>https://www.chapter64music.com/nl/music/written-in-the-heart/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.chapter64music.com/music/written-in-the-heart/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://www.chapter64music.com/nl/music/written-in-the-heart/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://www.chapter64music.com/de/music/written-in-the-heart/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/music/written-in-the-heart/" />
+</url>
+<url>
+<loc>https://www.chapter64music.com/de/music/written-in-the-heart/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.chapter64music.com/music/written-in-the-heart/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://www.chapter64music.com/nl/music/written-in-the-heart/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://www.chapter64music.com/de/music/written-in-the-heart/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.chapter64music.com/music/written-in-the-heart/" />
+</url>
 </urlset>
