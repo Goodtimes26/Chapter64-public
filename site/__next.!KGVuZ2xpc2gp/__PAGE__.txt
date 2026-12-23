@@ -14,7 +14,7 @@
 19:"static/chunks/423-4bd8d49cff0bd1f6.js"
 1a:"static/chunks/484-0f97d884c4b254e5.js"
 1b:"static/chunks/810-6164bac2a3c6dcef.js"
-1c:"static/chunks/215-4e3870aa70540fed.js"
+1c:"static/chunks/215-2335b7f4cab00c12.js"
 1d:"static/chunks/781-5942c5f9175d4e55.js"
 1e:"static/chunks/app/(english)/page-cc1994e5c42703a7.js"
 1f:I[4874,["423","$19","484","$1a","810","$1b","215","$1c","781","$1d","122","$1e"],""]
