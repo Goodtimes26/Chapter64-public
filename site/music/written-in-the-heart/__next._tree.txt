@@ -1,6 +1,7 @@
 :HL["/_next/static/css/3ec0a5258044aa96.css","style"]
+:HL["/_next/static/css/a34f85f2a437d1e8.css","style"]
 :HL["/_next/static/css/956005439cc945b9.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"route","t":"c","k":"music/written-in-the-heart","s":["_not-found","_global-error","gastenboek-beheer","lyrics-data","robots.txt","sitemap.xml"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"(english)","h":131136,"c":"$Q2"}]]
-0:{"b":"PGFUEcGn27U-dFx1Ooa0T","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"AQTaWqFGOPCPRLvfdBn1u","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
