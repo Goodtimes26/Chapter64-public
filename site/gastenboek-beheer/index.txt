@@ -2,34 +2,35 @@
 2:"static/chunks/423-4bd8d49cff0bd1f6.js"
 3:"static/chunks/484-0f97d884c4b254e5.js"
 4:"static/chunks/215-a32b8d00a8db97cc.js"
-5:"static/chunks/99-b5a7f9822d3e951f.js"
-6:"static/chunks/934-958f4dd0a42116fb.js"
-7:"static/chunks/app/(english)/page-723926fb8e63e592.js"
-8:"SiteDocumentLanguage"
-9:I[99,["423","$2","484","$3","215","$4","99","$5","934","$6","122","$7"],"$8"]
-a:I[99,["423","$2","484","$3","215","$4","99","$5","934","$6","122","$7"],"StudioSession"]
-b:I[7011,[],""]
-c:I[5759,[],""]
-10:"static/chunks/75fec8e3-8c914262ce91bd84.js"
-11:"static/chunks/407-667280e13ae42145.js"
-12:"static/chunks/app/gastenboek-beheer/page-904e75f80f4f530c.js"
-13:I[6677,["241","$10","407","$11","522","$12"],"GuestbookAdmin"]
-14:I[1914,[],"OutletBoundary"]
-15:"$Sreact.suspense"
-17:"ViewportBoundary"
-18:I[1914,[],"$17"]
-1a:"MetadataBoundary"
-1b:I[1914,[],"$1a"]
-1d:I[3433,[],"default",1]
+5:"static/chunks/512-43387a55b9148f21.js"
+6:"static/chunks/99-c28875b8fa44bc4b.js"
+7:"static/chunks/78-0bfdb6afd518730d.js"
+8:"static/chunks/app/(english)/page-7605ad421042eaf9.js"
+9:"SiteDocumentLanguage"
+a:I[99,["423","$2","484","$3","215","$4","512","$5","99","$6","78","$7","122","$8"],"$9"]
+b:I[99,["423","$2","484","$3","215","$4","512","$5","99","$6","78","$7","122","$8"],"StudioSession"]
+c:I[7011,[],""]
+d:I[5759,[],""]
+11:"static/chunks/75fec8e3-8c914262ce91bd84.js"
+12:"static/chunks/407-667280e13ae42145.js"
+13:"static/chunks/app/gastenboek-beheer/page-0c653e3113fea757.js"
+14:I[6677,["241","$11","407","$12","522","$13"],"GuestbookAdmin"]
+15:I[1914,[],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[1914,[],"$18"]
+1b:"MetadataBoundary"
+1c:I[1914,[],"$1b"]
+1e:I[3433,[],"default",1]
 :HL["/_next/static/css/80ee7d85a7c21c64.css","style"]
 :HL["/_next/static/css/f5f065899b5b98a0.css","style"]
 :HL["/_next/static/css/5b19cee0828a5df8.css","style"]
-e:X
-f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"frame subpage","lang":"nl","children":["$","$L13",null,{"origin":"https://qmqrmrkcmnnmdfoqphqc.supabase.co","apiKey":"sb_publishable_ZR90ZTgQb9jBFLIvTTc2qw_Ehm5lgcU"}]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5b19cee0828a5df8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
-d:[["children",{"s":"gastenboek-beheer","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Qf"}]]
-0:{"P":null,"c":["","gastenboek-beheer",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/80ee7d85a7c21c64.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/f5f065899b5b98a0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"studioAvailable":true,"children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1d",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"38pn_-qvGPWkmcvlsWoum"}
-e:C
-19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-1e:I[8367,[],"IconMark"]
-16:null
-1c:[["$","title","0",{"children":"Backstage · Gastenboek | CHAPTER64"}],["$","meta","1",{"name":"referrer","content":"no-referrer"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow, noarchive"}],["$","link","3",{"rel":"icon","href":"/favicon-16x16.png","type":"image/png","sizes":"16x16"}],["$","link","4",{"rel":"icon","href":"/favicon-32x32.png","type":"image/png","sizes":"32x32"}],["$","link","5",{"rel":"icon","href":"/favicon-48x48.png","type":"image/png","sizes":"48x48"}],["$","link","6",{"rel":"icon","href":"/favicon-96x96.png","type":"image/png","sizes":"96x96"}],["$","link","7",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","type":"image/png","sizes":"180x180"}],["$","$L1e","8",{}]]
+f:X
+10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"frame subpage","lang":"nl","children":["$","$L14",null,{"origin":"https://qmqrmrkcmnnmdfoqphqc.supabase.co","apiKey":"sb_publishable_ZR90ZTgQb9jBFLIvTTc2qw_Ehm5lgcU"}]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5b19cee0828a5df8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+e:[["children",{"s":"gastenboek-beheer","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
+0:{"P":null,"c":["","gastenboek-beheer",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/80ee7d85a7c21c64.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/f5f065899b5b98a0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","$La",null,{}],["$","$Lb",null,{"studioAvailable":true,"children":["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"FRY0hZbjNih2-R0CoqND5"}
+f:C
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1f:I[8367,[],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Backstage · Gastenboek | CHAPTER64"}],["$","meta","1",{"name":"referrer","content":"no-referrer"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow, noarchive"}],["$","link","3",{"rel":"icon","href":"/favicon-16x16.png","type":"image/png","sizes":"16x16"}],["$","link","4",{"rel":"icon","href":"/favicon-32x32.png","type":"image/png","sizes":"32x32"}],["$","link","5",{"rel":"icon","href":"/favicon-48x48.png","type":"image/png","sizes":"48x48"}],["$","link","6",{"rel":"icon","href":"/favicon-96x96.png","type":"image/png","sizes":"96x96"}],["$","link","7",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","type":"image/png","sizes":"180x180"}],["$","$L1f","8",{}]]
