@@ -1,8 +1,8 @@
 :HL["/_next/static/css/80ee7d85a7c21c64.css","style"]
-:HL["/_next/static/css/c11bb5af6140af73.css","style"]
+:HL["/_next/static/css/d0d14f9b52d6f31e.css","style"]
 :HL["/_next/static/css/74489c9f39351b77.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"route","t":"oc","k":"music/my-life/look-at-the-woman-i-became","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"language","t":"d","k":"nl","s":["_not-found","_global-error","gastenboek-beheer","lyrics-data","robots.txt","sitemap.xml"]},"h":196704,"c":"$Q3"}]]
 1:[["children",{"s":"(localized)","h":131168,"c":"$Q2"}]]
-0:{"b":"ec1z0qTv3e5xTENqEHwMf","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"Vss7qEV28h-USGggpNshl","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
