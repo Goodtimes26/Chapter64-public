@@ -1,8 +1,8 @@
 :HL["/_next/static/css/80ee7d85a7c21c64.css","style"]
 :HL["/_next/static/css/d0d14f9b52d6f31e.css","style"]
-:HL["/_next/static/css/74489c9f39351b77.css","style"]
+:HL["/_next/static/css/d447ba9778afc566.css","style"]
 :HL["/release-artwork/artist.jpg","image",{"fetchPriority":"high","media":"(width > 600px)"}]
 :HL["/release-artwork/artist-compact-900.jpg","image",{"fetchPriority":"high","media":"(max-width: 600px)"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"(english)","h":96,"c":"$Q2"}]]
-0:{"b":"VvFLhrHaxIIFvvwjXSQNm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"hed0SqEzuvRxjcMkWIMpd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
