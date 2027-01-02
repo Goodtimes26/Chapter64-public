@@ -1,6 +1,6 @@
 :HL["/_next/static/css/80ee7d85a7c21c64.css","style"]
-:HL["/_next/static/css/f5f065899b5b98a0.css","style"]
+:HL["/_next/static/css/c11bb5af6140af73.css","style"]
 :HL["/_next/static/css/5b19cee0828a5df8.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"gastenboek-beheer","h":96,"c":"$Q2"}]]
-0:{"b":"nAQx8uahQAfd6C1svGgCa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"nut4TnZMMQyzrGpt7nMYH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
